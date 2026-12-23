@@ -50,4 +50,4 @@ Coming soon...
 ### 📫 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/christabel-quaye-780a1a1a9/)
-- Portfolio: [https://christabel-quaye.vercel.app/]
+- [Portfolio](https://christabel-quaye.vercel.app/)
